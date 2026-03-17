@@ -1,0 +1,9 @@
+export default function StatCard({ label, value, helper }) {
+  return (
+    <div className="stat-card glass-card">
+      <div className="stat-label">{label}</div>
+      <div className="stat-value">{value}</div>
+      <div className="stat-helper">{helper}</div>
+    </div>
+  );
+}
